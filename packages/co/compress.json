@@ -1,0 +1,2 @@
+{"t":"owners","github":[{"id":261244723,"login":"noler-projects"}]}
+{"t":"version","vers":"0.4.0","url":"https://github.com/openrattleorg/crates-index/releases/download/compress-v0.4.0/compress-0.4.0.zip","sha256":"23801eefc3224bec8b964de71f79c3e6c13207084d44602a19c650e67ae10e88","size":215380,"crates":["compress"],"requires":{},"description":"DEFLATE, gzip and zlib (RFC 1951, 1952, 1950) with a limit on decoded output, CRC-32 and Adler-32. Not proved yet.","license":"Apache-2.0","repository":"https://github.com/openrattleorg/rattle"}
