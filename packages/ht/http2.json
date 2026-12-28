@@ -1,0 +1,2 @@
+{"t":"owners","github":[{"id":261244723,"login":"noler-projects"}]}
+{"t":"version","vers":"0.1.0","url":"https://github.com/openrattleorg/crates-index/releases/download/http2-v0.1.0/http2-0.1.0.zip","sha256":"1e89f444291a7ec61b504f9aaad633321d53ac7695bc7119a631cfba1f04488a","size":174138,"crates":["http2"],"requires":{},"description":"HTTP/2 HPACK header compression (RFC 7541), frames and stream flow control (RFC 9113), with no I/O. Not proved yet.","license":"Apache-2.0","repository":"https://github.com/openrattleorg/rattle"}
