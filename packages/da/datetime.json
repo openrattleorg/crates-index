@@ -1,0 +1,2 @@
+{"t":"owners","github":[{"id":261244723,"login":"noler-projects"}]}
+{"t":"version","vers":"0.1.0","url":"https://github.com/openrattleorg/crates-index/releases/download/datetime-v0.1.0/datetime-0.1.0.zip","sha256":"ef04d10cac38641bf80cb7e10b947a47ef45d895a4127ceda52e715d6ed6d181","size":110183,"crates":["datetime"],"requires":{},"description":"Calendar dates, time zones from zone files and POSIX rules, RFC 3339 and HTTP dates. Not proved yet.","license":"Apache-2.0","repository":"https://github.com/openrattleorg/rattle"}
