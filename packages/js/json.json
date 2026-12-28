@@ -1,0 +1,2 @@
+{"t":"owners","github":[{"id":261244723,"login":"noler-projects"}]}
+{"t":"version","vers":"0.1.0","url":"https://github.com/openrattleorg/crates-index/releases/download/json-v0.1.0/json-0.1.0.zip","sha256":"96a12a6773042c273e37e3add5ac6651b16ae78666d9746f6731f1fe3aefe9e2","size":169393,"crates":["json"],"requires":{},"description":"JSON values with a strict decoder and encoder (RFC 8259), no I/O. Not proved yet.","license":"Apache-2.0","repository":"https://github.com/openrattleorg/rattle"}
