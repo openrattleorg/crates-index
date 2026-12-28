@@ -1,0 +1,2 @@
+{"t":"owners","github":[{"id":1854221,"login":"dmattp"}]}
+{"t":"version","vers":"0.1.0","url":"https://github.com/dmattp/rattle-mqtt/releases/download/v0.1.0/mqtt-0.1.0.zip","sha256":"97c5b3dc3274fb4e4226b827b06f631774fd24cbe4e25eb7fc386f9decddf389","size":50853,"crates":["mqtt"],"requires":{},"description":"Native MQTT 3.1.1 client for Rattle with TCP, clean sessions and QoS 0 and 1","license":"Apache-2.0","repository":"https://github.com/dmattp/rattle-mqtt"}
