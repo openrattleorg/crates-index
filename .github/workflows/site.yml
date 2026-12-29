@@ -15,7 +15,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  RATTLE_COMMIT: "8b6013b2cbcd51a42644f3156d95021931f458d0"
+  RATTLE_COMMIT: "d3086e133e61606115e8fdffc39a901a0cd96b65"
 
 jobs:
   build:
