@@ -31,9 +31,9 @@ concurrency:
 
 env:
   # The commit of openrattleorg/rattle whose .github/scripts/crate_index_bot.py and crate_index.py run here: a
-  # commit of its main, first the one that landed the bot (#754), now the first after the rename to Rust's names (#834).
+  # commit of its main, since 1 Jan 2027 one whose bot also downloads and checks the archive of a new version (V4 to V6).
   # It moves by pull request only.
-  RATTLE_COMMIT: "d685149d225ab64998929a41504a63d31829df9e"
+  RATTLE_COMMIT: "fdf35cd6d86038cc56f3f56ee673d659a9f5012d"
 
 jobs:
   validate:
